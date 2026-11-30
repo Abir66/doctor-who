@@ -148,7 +148,7 @@ python3 scripts/reset.py                                  # delete the example p
 
 |                                                                            |                                                                      |
 | -------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| ![University page with ranked professors](docs/screenshots/university.png) |                                                                      |
+| ![University page with ranked professors](docs/screenshots/university.png) | ![Professor page](docs/screenshots/professor.png)                    |
 | University page: ranked quick look of professors                           | Professor page: research, recruiting, lab check, fit, email pointers |
 | ![Paper note](docs/screenshots/paper.png)                                  | ![Admissions section](docs/screenshots/admissions.png)               |
 | Paper note: abstract and plain-words summary                               | Admissions: deadlines, fees, waivers, requirements, funding          |
