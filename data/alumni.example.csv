@@ -1,0 +1,3 @@
+id,name,university,university_name,state,program,target_program,intake,school_batch,school_dept,email,social
+jane-rahman-2019,Jane Rahman,virginia-tech,Virginia Tech,Virginia,PhD,CS,Fall 25,2019,CSE,jane@example.com,https://www.linkedin.com/in/example
+john-hossain-2018,John Hossain,,Clarkson University,New York,MSc,ECE,Fall 24,2018,EEE,,

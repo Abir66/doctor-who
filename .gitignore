@@ -1,0 +1,14 @@
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+.DS_Store
+
+# Alumni contact details stay on this laptop. data/alumni.example.csv shows the format.
+data/alumni.csv
+# Same for lab members found by the lab check. data/lab_people.example.csv shows the format.
+data/lab_people.csv
+# Downloaded paper PDFs: large, and the paper notes in wiki/papers/ link to their sources.
+raw/papers/
+data/.cache/
+__pycache__/
+me/contacts.md

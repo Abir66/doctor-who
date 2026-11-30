@@ -1,0 +1,30 @@
+id,label,group,csrankings_code,counted
+artificial_intelligence,Artificial intelligence,ai,ai,yes
+computer_vision,Computer vision,ai,vision,yes
+machine_learning,Machine learning,ai,mlmining,yes
+natural_language_processing,Natural language processing,ai,nlp,yes
+web_and_information_retrieval,Web and information retrieval,ai,inforet,yes
+computer_architecture,Computer architecture,systems,arch,yes
+computer_networks,Computer networks,systems,comm,yes
+computer_security,Computer security,systems,sec,yes
+databases,Databases,systems,mod,yes
+design_automation,Design automation,systems,da,yes
+embedded_and_realtime_systems,Embedded and real-time systems,systems,bed,yes
+high_performance_computing,High-performance computing,systems,hpc,yes
+measurement_and_performance_analysis,Measurement and performance analysis,systems,metrics,yes
+mobile_computing,Mobile computing,systems,mobile,yes
+operating_systems,Operating systems,systems,ops,yes
+programming_languages,Programming languages,systems,plan,yes
+software_engineering,Software engineering,systems,soft,yes
+distributed_systems,Distributed systems,systems,,no
+ml_systems,ML systems,systems,,no
+algorithms_and_complexity,Algorithms and complexity,theory,act,yes
+cryptography,Cryptography,theory,crypt,yes
+logic_and_verification,Logic and verification,theory,log,yes
+computational_biology_and_bioinformatics,Computational biology and bioinformatics,interdisciplinary,bio,yes
+computer_graphics,Computer graphics,interdisciplinary,graph,yes
+computer_science_education,Computer science education,interdisciplinary,csed,yes
+economics_and_computation,Economics and computation,interdisciplinary,ecom,yes
+human_computer_interaction,Human-computer interaction,interdisciplinary,chi,yes
+robotics,Robotics,interdisciplinary,robotics,yes
+visualization,Visualization,interdisciplinary,visualization,yes

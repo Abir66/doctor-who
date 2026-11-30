@@ -1,0 +1,10 @@
+/* Full-width pages: put `cssclasses: [wide]` in a page's header. */
+.wide {
+  --file-line-width: 100%;
+}
+.wide .markdown-preview-sizer,
+.wide .cm-sizer,
+.wide .cm-contentContainer,
+.wide .cm-content {
+  max-width: 100% !important;
+}

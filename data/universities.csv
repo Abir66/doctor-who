@@ -1,0 +1,232 @@
+id,name,other_names,country,state,web_domain,in_csrankings,score_overall,rank_overall,score_ai,rank_ai,score_systems,rank_systems,score_theory,rank_theory,score_interdisciplinary,rank_interdisciplinary
+air-force-institute-of-technology,Air Force Institute of Technology,Air Force Inst. of Technology,us,,afit.edu,yes,1.0,209,,,,,,,1.1,173
+arizona-state-university,Arizona State University,,us,,scai.engineering.asu.edu,yes,4.3,42,20.2,29,3.2,44,1.9,62,3.5,41
+auburn-university,Auburn University,,us,,eng.auburn.edu,yes,1.4,133,3.6,109,1.3,111,,,,
+augusta-university,Augusta University,,us,,augusta.edu,yes,1.6,112,2.2,136,1.3,111,1.7,72,1.8,89
+baylor-university,Baylor University,,us,,ecs.baylor.edu,yes,1.1,182,1.6,164,1.1,158,,,,
+binghamton-university,Binghamton University,,us,,binghamton.edu,yes,2.3,75,5.3,85,2.4,57,,,1.5,114
+boise-state-university,Boise State University,,us,,boisestate.edu,yes,1.1,182,1.5,172,1.1,158,,,1.1,173
+boston-college,Boston College,,us,,bc.edu,yes,1.4,133,2.2,136,1.1,158,2.0,59,1.5,114
+boston-university,Boston University,,us,,bu.edu,yes,4.5,39,18.6,33,3.3,43,7.0,22,2.4,70
+brandeis-university,Brandeis University,,us,,brandeis.edu,yes,1.3,146,3.2,116,1.1,158,,,1.1,173
+brigham-young-university,Brigham Young University,,us,,cs.byu.edu,yes,1.5,124,2.8,125,1.2,129,,,1.7,99
+brock-university,Brock University,,ca,,brocku.ca,yes,1.0,209,1.1,198,1.0,186,,,,
+brown-university,Brown University,,us,,cs.brown.edu,yes,3.9,56,11.4,58,2.2,62,3.0,38,5.4,18
+california-institute-of-technology,California Institute of Technology,California Inst. of Technology,us,,cms.caltech.edu,yes,2.1,87,6.8,72,1.2,129,2.1,58,2.1,77
+carleton-university,Carleton University,,ca,,carleton.ca,yes,1.5,124,2.6,127,1.2,129,1.4,87,1.7,99
+carnegie-mellon-university,Carnegie Mellon University,,us,,csd.cs.cmu.edu,yes,20.6,1,90.4,1,12.2,2,22.5,1,16.9,1
+case-western-reserve-university,Case Western Reserve University,,us,,engineering.case.edu,yes,1.6,112,4.2,104,1.4,99,,,1.2,152
+claremont-graduate-university,Claremont Graduate University,,us,,cgu.edu,yes,,,,,,,,,,
+clemson-university,Clemson University,,us,,clemson.edu,yes,2.2,79,4.0,105,1.6,84,,,3.3,46
+cleveland-state-university,Cleveland State University,,us,,engineering.csuohio.edu,yes,1.3,146,2.0,145,1.1,158,,,1.2,152
+college-of-william-and-mary,College of William and Mary,,us,,wm.edu,yes,2.4,71,5.6,81,2.3,61,,,1.9,83
+colorado-school-of-mines,Colorado School of Mines,,us,,cs.mines.edu,yes,1.5,124,1.8,153,1.4,99,,,1.8,89
+colorado-state-university,Colorado State University,,us,,compsci.colostate.edu,yes,1.6,112,2.6,127,1.5,94,1.3,94,1.6,108
+columbia-university,Columbia University,,us,,cs.columbia.edu,yes,6.7,21,23.6,22,4.9,22,7.6,19,4.4,26
+concordia-university,Concordia University,,ca,,concordia.ca,yes,1.9,92,4.8,90,1.6,84,1.1,113,1.6,108
+cornell-university,Cornell University,,us,,cs.cornell.edu,yes,10.5,8,49.8,3,6.8,11,9.3,16,7.6,11
+cuny,CUNY,City University of New York,us,,gc.cuny.edu,yes,1.7,104,3.2,116,1.4,99,1.8,64,1.5,114
+dalhousie-university,Dalhousie University,,ca,,dal.ca,yes,1.6,112,3.9,107,1.2,129,,,1.7,99
+dartmouth-college,Dartmouth College,,us,,web.cs.dartmouth.edu,yes,2.5,67,6.8,72,1.5,94,2.3,53,3.0,54
+depaul-university,DePaul University,,us,,cdm.depaul.edu,yes,1.3,146,1.5,172,1.2,129,1.4,87,1.5,114
+drexel-university,Drexel University,,us,,drexel.edu,yes,1.8,95,4.6,96,1.1,158,1.8,64,1.9,83
+duke-university,Duke University,,us,,cs.duke.edu,yes,5.0,32,16.1,39,4.6,23,4.1,29,2.7,61
+emory-university,Emory University,,us,,computerscience.emory.edu,yes,2.0,89,8.9,65,1.3,111,,,1.7,99
+ets-montreal,ETS Montreal,,ca,,etsmtl.ca,yes,1.3,146,3.3,115,,,,,1.2,152
+florida-atlantic-university,Florida Atlantic University,,us,,fau.edu,yes,1.2,160,1.6,164,1.1,158,,,1.2,152
+florida-institute-of-technology,Florida Institute of Technology,,us,,cs.fit.edu,yes,1.0,209,1.0,210,,,,,1.0,196
+florida-international-university,Florida International University,,us,,cis.fiu.edu,yes,1.8,95,3.1,121,1.6,84,,,1.8,89
+florida-state-university,Florida State University,,us,,cs.fsu.edu,yes,2.3,75,4.3,102,2.1,67,2.3,53,1.7,99
+george-mason-university,George Mason University,,us,,cs.gmu.edu,yes,4.7,34,10.8,60,3.8,37,1.7,72,6.1,13
+george-washington-university,George Washington University,,us,,cs.engineering.gwu.edu,yes,1.7,104,3.2,116,1.7,78,1.1,113,1.3,136
+georgetown-university,Georgetown University,,us,,cs.georgetown.edu,yes,1.8,95,3.2,116,1.4,99,3.4,36,1.3,136
+georgia-institute-of-technology,Georgia Institute of Technology,,us,,cc.gatech.edu,yes,13.7,4,39.8,7,9.2,4,17.1,4,11.4,6
+georgia-state-university,Georgia State University,,us,,csds.gsu.edu,yes,1.3,146,2.2,136,1.1,158,,,1.3,136
+harvard-university,Harvard University,,us,,seas.harvard.edu,yes,4.3,42,14.5,42,2.8,50,3.8,33,4.1,29
+illinois-institute-of-technology,Illinois Institute of Technology,,us,,iit.edu,yes,1.6,112,2.6,127,1.7,78,1.1,113,1.2,152
+indiana-state-university,Indiana State University,,us,,cs.indstate.edu,yes,,,,,,,,,,
+indiana-university,Indiana University,Indiana University Bloomington,us,,cs.indiana.edu,yes,3.2,59,8.1,67,2.4,57,1.8,64,3.4,42
+iowa-state-university,Iowa State University,,us,,cs.iastate.edu,yes,2.0,89,4.4,99,1.7,78,1.4,87,1.8,89
+iupui,IUPUI,,us,,cs.iupui.edu,yes,1.2,160,1.4,178,,,,,1.4,125
+johns-hopkins-university,Johns Hopkins University,,us,,cs.jhu.edu,yes,4.3,42,31.8,13,2.2,62,5.6,26,2.9,55
+kansas-state-university,Kansas State University,,us,,cs.ksu.edu,yes,1.1,182,1.4,178,1.0,186,,,,
+kent-state-university,Kent State University,,us,,kent.edu,yes,1.4,133,1.7,159,1.3,111,1.2,101,1.4,125
+lehigh-university,Lehigh University,,us,,engineering.lehigh.edu,yes,1.6,112,4.7,93,1.2,129,,,1.8,89
+louisiana-state-university,Louisiana State University,,us,,lsu.edu,yes,1.5,124,2.1,142,1.5,94,1.1,113,1.4,125
+massachusetts-institute-of-technology,Massachusetts Institute of Technology,Massachusetts Inst. of Technology,us,,eecs.mit.edu,yes,11.3,5,37.6,8,8.0,7,15.2,8,7.7,10
+mcgill-university,McGill University,,ca,,cs.mcgill.ca,yes,2.4,71,6.1,77,1.2,129,2.8,42,3.6,40
+mcmaster-university,McMaster University,,ca,,eng.mcmaster.ca,yes,1.4,133,2.5,132,1.2,129,,,1.5,114
+memorial-university-of-newfoundland,Memorial University of Newfoundland,Memorial Univ. of Newfoundland,ca,,mun.ca,yes,1.1,182,1.1,198,,,1.4,87,1.1,173
+michigan-state-university,Michigan State University,,us,,cse.msu.edu,yes,2.5,67,13.2,48,1.7,78,1.2,101,2.1,77
+michigan-technological-university,Michigan Technological University,,us,,mtu.edu,yes,1.3,146,1.2,188,1.2,129,1.7,72,1.3,136
+mississippi-state-university,Mississippi State University,,us,,cse.msstate.edu,yes,1.1,182,1.3,183,1.0,186,1.1,113,1.1,173
+missouri-s-and-t,Missouri S&T,Missouri University of Science and Technology,us,,cs.mst.edu,yes,1.2,160,1.7,159,1.2,129,,,1.1,173
+montana-state-university,Montana State University,,us,,cs.montana.edu,yes,1.1,182,1.1,198,1.0,186,1.1,113,1.1,173
+naval-postgraduate-school,Naval Postgraduate School,,us,,nps.edu,yes,1.1,182,,,1.2,129,1.1,113,1.2,152
+new-mexico-state-university,New Mexico State University,,us,,cs.nmsu.edu,yes,1.2,160,1.6,164,1.1,158,,,1.1,173
+new-mexico-tech,New Mexico Tech,New Mexico Institute of Mining and Technology,us,,nmt.edu,yes,1.0,209,1.0,210,,,,,,
+new-york-tech,New York Tech,,us,,nyit.edu,yes,1.2,160,1.6,164,,,,,1.3,136
+new-york-university,New York University,,us,,cs.nyu.edu,yes,7.7,15,31.8,13,4.2,31,18.1,2,5.6,16
+njit,NJIT,New Jersey Institute of Technology,us,,cs.njit.edu,yes,2.5,67,6.0,78,2.2,62,1.3,94,2.3,72
+north-carolina-state-university,North Carolina State University,,us,,csc.ncsu.edu,yes,4.2,46,7.2,70,4.5,25,2.4,52,3.2,49
+north-dakota-state-university,North Dakota State University,,us,,cs.ndsu.nodak.edu,yes,,,,,,,,,,
+northeastern-university,Northeastern University,,us,,khoury.northeastern.edu,yes,9.4,12,29.8,16,6.2,13,10.5,12,8.1,9
+northern-arizona-university,Northern Arizona University,,us,,nau.edu,yes,1.2,160,1.2,188,1.3,111,,,1.1,173
+northwestern-university,Northwestern University,,us,,mccormick.northwestern.edu,yes,5.4,27,14.3,44,3.9,35,4.1,29,5.4,18
+nova-southeastern-university,Nova Southeastern University,,us,,cec.nova.edu,yes,1.1,182,1.2,188,,,,,1.1,173
+oakland-university,Oakland University,,us,,oakland.edu,yes,1.3,146,2.4,133,1.3,111,,,1.0,196
+ohio-state-university,Ohio State University,The Ohio State University,us,,cse.osu.edu,yes,4.0,51,14.3,44,4.3,30,1.8,64,2.0,80
+ohio-university,Ohio University,,us,,ohio.edu,yes,1.1,182,,,1.1,158,,,1.2,152
+ohsu,OHSU,,us,,ohsu.edu,yes,1.0,209,1.3,183,,,,,,
+oklahoma-state-university,Oklahoma State University,,us,,cs.okstate.edu,yes,1.0,209,1.1,198,1.1,158,,,,
+old-dominion-university,Old Dominion University,,us,,cs.odu.edu,yes,1.2,160,1.5,172,1.2,129,,,1.3,136
+ontario-tech-university,Ontario Tech University,,ca,,engineering.ontariotechu.ca,yes,,,,,,,,,,
+oregon-state-university,Oregon State University,,us,,eecs.oregonstate.edu,yes,3.6,58,13.2,48,2.1,67,3.0,38,3.7,36
+pennsylvania-state-university,Pennsylvania State University,,us,,eecs.psu.edu,yes,4.7,34,21.3,26,4.5,25,1.9,62,2.6,64
+polytechnique-montreal,Polytechnique Montreal,,ca,,polymtl.ca,yes,1.7,104,5.0,87,1.3,111,1.1,113,1.4,125
+portland-state-university,Portland State University,,us,,web.cecs.pdx.edu,yes,1.4,133,2.0,145,1.1,158,1.6,76,1.3,136
+princeton-university,Princeton University,,us,,cs.princeton.edu,yes,7.3,18,19.4,31,5.3,18,10.2,13,5.5,17
+purdue-university,Purdue University,,us,,cs.purdue.edu,yes,8.5,14,21.0,27,8.3,5,7.1,21,5.1,21
+queens-university,Queen's University,Queen’s University,ca,,cs.queensu.ca,yes,1.3,146,2.2,136,1.2,129,,,1.3,136
+rensselaer-polytechnic-institute,Rensselaer Polytechnic Institute,,us,,compsci.rpi.edu,yes,1.8,95,4.8,90,1.3,111,1.6,76,1.5,114
+rice-university,Rice University,,us,,cs.rice.edu,yes,4.2,46,12.8,52,3.9,35,2.7,45,2.6,64
+rochester-institute-of-technology,Rochester Institute of Technology,Rochester Inst. of Technology,us,,rit.edu,yes,3.0,61,12.3,56,1.9,75,1.6,76,3.2,49
+royal-military-college-of-canada,Royal Military College of Canada,,ca,,rmc-cmr.ca,yes,,,,,,,,,,
+rutgers-university,Rutgers University,Rutgers University - New Brunswick,us,,cs.rutgers.edu,yes,5.1,31,19.2,32,3.2,44,5.6,26,4.3,27
+saint-louis-university,Saint Louis University,,us,,,yes,1.1,182,1.2,188,1.1,158,1.0,129,1.1,173
+simon-fraser-university,Simon Fraser University,,ca,,sfu.ca,yes,4.2,46,13.3,47,2.8,50,2.6,48,4.8,24
+siu-carbondale,SIU Carbondale,Southern Illinois University Carbondale,us,,www2.cs.siu.edu,yes,,,,,,,,,,
+southern-methodist-university,Southern Methodist University,,us,,smu.edu,yes,1.2,160,1.2,188,1.2,129,,,1.1,173
+stanford-university,Stanford University,,us,,cs.stanford.edu,yes,9.6,11,42.9,6,4.0,32,13.8,10,12.5,3
+stevens-institute-of-technology,Stevens Institute of Technology,,us,,cs.stevens.edu,yes,2.2,79,6.9,71,2.0,71,1.4,87,1.5,114
+stony-brook-university,Stony Brook University,,us,,cs.stonybrook.edu,yes,5.5,26,17.9,34,4.0,32,6.1,24,3.9,34
+syracuse-university,Syracuse University,,us,,ecs.syracuse.edu,yes,1.5,124,2.9,123,1.4,99,1.1,113,1.2,152
+temple-university,Temple University,,us,,cis.temple.edu,yes,1.8,95,5.5,82,1.4,99,,,1.4,125
+texas-a-and-m-university,Texas A&M University,,us,,engineering.tamu.edu,yes,4.6,37,21.4,25,3.0,46,2.8,42,4.0,31
+texas-state-university,Texas State University,TXST; Texas State,us,,cs.txstate.edu,yes,1.5,124,1.8,153,1.5,94,,,1.7,99
+texas-tech-university,Texas Tech University,,us,,depts.ttu.edu,yes,1.3,146,1.9,149,1.3,111,,,1.1,173
+the-university-of-alabama,The University of Alabama,University of Alabama,us,,cs.ua.edu,yes,1.2,160,1.6,164,1.1,158,,,1.3,136
+toronto-metropolitan-university,Toronto Metropolitan University,,ca,,scs.torontomu.ca,yes,1.1,182,1.4,178,,,,,1.0,196
+towson-university,Towson University,,us,,towson.edu,yes,1.1,182,1.1,198,,,1.3,94,1.2,152
+tti-chicago,TTI Chicago,,us,,ttic.uchicago.edu,yes,1.8,95,6.5,74,,,2.7,45,1.5,114
+tufts-university,Tufts University,,us,,engineering.tufts.edu,yes,2.3,75,4.0,105,2.0,71,1.6,76,2.3,72
+tulane-university,Tulane University,,us,,cs.tulane.edu,yes,1.9,92,4.5,98,1.7,78,1.2,101,1.6,108
+uccs,UCCS,,us,,cs.uccs.edu,yes,1.2,160,1.8,153,1.2,129,,,1.1,173
+unc-charlotte,UNC - Charlotte,University of North Carolina at Charlotte,us,,cci.charlotte.edu,yes,2.2,79,5.5,82,1.6,84,,,2.9,55
+unc-greensboro,UNC - Greensboro,,us,,compsci.uncg.edu,yes,1.0,209,,,,,,,1.0,196
+university-of-arkansas-little-rock,University of Arkansas - Little Rock,Univ. of Arkansas - Little Rock,us,,ualr.edu,yes,1.0,209,,,1.0,186,,,,
+university-of-california-berkeley,University of California - Berkeley,"Univ. of California - Berkeley; University of California, Berkeley",us,,eecs.berkeley.edu,yes,10.6,7,34.5,10,7.3,10,16.6,5,7.1,12
+university-of-california-davis,University of California - Davis,"Univ. of California - Davis; University of California, Davis",us,,cs.ucdavis.edu,yes,4.0,51,13.0,51,3.0,46,2.6,48,3.3,46
+university-of-california-irvine,University of California - Irvine,"Univ. of California - Irvine; University of California, Irvine",us,,cs.ics.uci.edu,yes,5.9,24,16.3,37,6.0,14,2.9,41,3.7,36
+university-of-california-los-angeles,University of California - Los Angeles,"Univ. of California - Los Angeles; University of California, Los Angeles",us,,cs.ucla.edu,yes,6.6,22,33.3,11,4.6,23,9.4,15,3.3,46
+university-of-california-merced,University of California - Merced,Univ. of California - Merced,us,,engineering.ucmerced.edu,yes,2.2,79,7.6,69,1.7,78,,,1.9,83
+university-of-california-riverside,University of California - Riverside,"Univ. of California - Riverside; University of California, Riverside",us,,cs.ucr.edu,yes,5.3,29,9.7,63,7.4,9,2.5,50,2.7,61
+university-of-california-san-diego,University of California - San Diego,Univ. of California - San Diego,us,,cse.ucsd.edu,yes,14.8,3,46.2,5,10.4,3,16.4,6,11.5,5
+university-of-california-santa-barbara,University of California - Santa Barbara,"Univ. of California - Santa Barbara; University of California, Santa Barbara",us,,cs.ucsb.edu,yes,4.6,37,17.5,35,3.7,38,5.9,25,2.4,70
+university-of-california-santa-cruz,University of California - Santa Cruz,Univ. of California - Santa Cruz,us,,engineering.ucsc.edu,yes,4.4,41,12.8,52,3.5,41,3.9,32,3.1,52
+university-of-illinois-at-urbana-champaign,University of Illinois at Urbana-Champaign,Univ. of Illinois at Urbana-Champaign; University of Illinois Urbana-Champaign,us,,siebelschool.illinois.edu,yes,16.7,2,69.8,2,12.5,1,18.0,3,9.5,8
+university-of-louisiana-lafayette,University of Louisiana - Lafayette,Univ. of Louisiana - Lafayette,us,,computing.louisiana.edu,yes,1.3,146,1.4,178,1.2,129,,,1.4,125
+university-of-maryland-baltimore-county,University of Maryland - Baltimore County,"Univ. of Maryland - Baltimore County; University of Maryland, Baltimore County",us,,csee.umbc.edu,yes,1.7,104,4.7,93,1.2,129,,,2.0,80
+university-of-maryland-college-park,University of Maryland - College Park,"Univ. of Maryland - College Park; University of Maryland, College Park",us,,cs.umd.edu,yes,10.3,9,49.3,4,5.6,17,5.1,28,13.3,2
+university-of-massachusetts-amherst,University of Massachusetts Amherst,Univ. of Massachusetts Amherst,us,,cics.umass.edu,yes,5.8,25,32.5,12,4.4,27,2.8,42,3.7,36
+university-of-massachusetts-dartmouth,University of Massachusetts Dartmouth,Univ. of Massachusetts Dartmouth,us,,,yes,1.1,182,1.2,188,1.2,129,,,1.0,196
+university-of-missouri-kansas-city,University of Missouri - Kansas City,Univ. of Missouri - Kansas City,us,,sse.umkc.edu,yes,1.1,182,1.7,159,1.1,158,,,,
+university-of-wisconsin-milwaukee,University of Wisconsin - Milwaukee,Univ. of Wisconsin - Milwaukee,us,,uwm.edu,yes,1.1,182,1.1,198,1.0,186,1.5,83,,
+universite-de-sherbrooke,Université de Sherbrooke,,ca,,usherbrooke.ca,yes,1.2,160,1.4,178,,,2.3,53,1.2,152
+universite-du-quebec-a-montreal,Université du Québec à Montréal,,ca,,professeurs.uqam.ca,yes,1.1,182,1.7,159,1.0,186,1.1,113,1.1,173
+universite-laval,Université Laval,,ca,,www2.ift.ulaval.ca,yes,1.4,133,3.8,108,,,,,1.5,114
+university-at-albany-suny,University at Albany - SUNY,University at Albany,us,,albany.edu,yes,1.3,146,3.0,122,1.1,158,,,1.3,136
+university-at-buffalo,University at Buffalo,,us,,cse.buffalo.edu,yes,4.0,51,14.2,46,3.6,39,1.7,72,2.8,57
+university-of-alabama-birmingham,University of Alabama - Birmingham,,us,,uab.edu,yes,1.0,209,1.1,198,1.0,186,,,,
+university-of-alabama-huntsville,University of Alabama - Huntsville,University of Alabama at Huntsville,us,,uah.edu,yes,1.0,209,,,1.0,186,,,,
+university-of-alberta,University of Alberta,,ca,,ualberta.ca,yes,2.4,71,17.0,36,1.4,99,1.6,76,1.9,83
+university-of-arizona,University of Arizona,,us,,cs.arizona.edu,yes,2.0,89,4.9,89,1.6,84,1.2,101,1.8,89
+university-of-arkansas,University of Arkansas,,us,,csce.uark.edu,yes,1.3,146,2.7,126,1.1,158,1.4,87,1.0,196
+university-of-british-columbia,University of British Columbia,,ca,,cs.ubc.ca,yes,4.7,34,15.4,40,3.5,41,2.0,59,4.7,25
+university-of-calgary,University of Calgary,,ca,,science.ucalgary.ca,yes,1.8,95,1.9,149,1.5,94,1.2,101,2.6,64
+university-of-central-florida,University of Central Florida,,us,,cs.ucf.edu,yes,3.7,57,16.3,37,2.8,50,,,3.4,42
+university-of-chicago,University of Chicago,,us,,computerscience.uchicago.edu,yes,5.4,27,12.5,55,5.0,21,3.5,34,4.1,29
+university-of-cincinnati,University of Cincinnati,,us,,ceas.uc.edu,yes,1.4,133,2.6,127,1.2,129,,,1.3,136
+university-of-colorado-denver,University of Colorado - Denver,,us,,engineering.ucdenver.edu,yes,1.1,182,1.1,198,1.1,158,,,1.3,136
+university-of-colorado-boulder,University of Colorado Boulder,,us,,colorado.edu,yes,4.0,51,9.7,63,2.7,54,2.7,45,5.3,20
+university-of-connecticut,University of Connecticut,UConn,us,,computing.engineering.uconn.edu,yes,2.5,67,5.9,80,2.1,67,2.0,59,1.9,83
+university-of-delaware,University of Delaware,,us,,cis.udel.edu,yes,2.2,79,4.4,99,1.6,84,1.5,83,2.8,57
+university-of-denver,University of Denver,,us,,ritchieschool.du.edu,yes,1.1,182,,,,,,,1.3,136
+university-of-florida,University of Florida,,us,,cise.ufl.edu,yes,2.7,63,5.0,87,2.2,62,1.8,64,2.8,57
+university-of-georgia,University of Georgia,,us,,cobweb.cs.uga.edu,yes,2.1,87,3.6,109,2.4,57,,,1.6,108
+university-of-guelph,University of Guelph,,ca,,uoguelph.ca,yes,1.4,133,2.4,133,1.3,111,1.1,113,1.4,125
+university-of-hawaii-at-manoa,University of Hawaii at Manoa,,us,,ics.hawaii.edu,yes,1.2,160,1.5,172,1.2,129,1.6,76,1.0,196
+university-of-houston,University of Houston,,us,,www2.cs.uh.edu,yes,1.6,112,3.2,116,1.3,111,1.4,87,1.5,114
+university-of-idaho,University of Idaho,,us,,uidaho.edu,yes,1.0,209,1.1,198,,,,,,
+university-of-illinois-at-chicago,University of Illinois at Chicago,University of Illinois Chicago,us,,cs.uic.edu,yes,4.3,42,25.2,19,2.5,56,3.2,37,3.4,42
+university-of-iowa,University of Iowa,,us,,cs.uiowa.edu,yes,1.6,112,2.9,123,1.4,99,1.8,64,1.3,136
+university-of-kansas,University of Kansas,,us,,eecs.ku.edu,yes,1.4,133,1.9,149,1.6,84,,,1.1,173
+university-of-kentucky,University of Kentucky,,us,,cs.engr.uky.edu,yes,1.4,133,3.5,112,1.2,129,,,1.0,196
+university-of-louisville,University of Louisville,,us,,engineering.louisville.edu,yes,1.1,182,1.2,188,,,,,1.2,152
+university-of-maine,University of Maine,,us,,umaine.edu,yes,,,,,,,,,,
+university-of-manitoba,University of Manitoba,,ca,,cs.umanitoba.ca,yes,1.4,133,2.1,142,1.1,158,1.1,113,1.6,108
+university-of-massachusetts-boston,University of Massachusetts Boston,,us,,cs.umb.edu,yes,1.2,160,1.8,153,1.1,158,,,1.1,173
+university-of-massachusetts-lowell,University of Massachusetts Lowell,,us,,uml.edu,yes,1.7,104,4.4,99,1.4,99,1.2,101,1.4,125
+university-of-memphis,University of Memphis,,us,,memphis.edu,yes,1.5,124,2.6,127,1.1,158,1.2,101,1.8,89
+university-of-miami,University of Miami,,us,,cs.miami.edu,yes,1.0,209,1.0,210,1.1,158,,,,
+university-of-michigan,University of Michigan,"University of Michigan, Ann Arbor",us,,cse.engin.umich.edu,yes,10.1,10,34.7,9,8.3,5,9.6,14,6.0,15
+university-of-michigan-dearborn,University of Michigan-Dearborn,,us,,umdearborn.edu,yes,1.2,160,1.1,198,1.3,111,,,1.1,173
+university-of-minnesota,University of Minnesota,University of Minnesota Twin Cities,us,,cse.umn.edu,yes,4.0,51,12.6,54,2.8,50,2.2,57,4.0,31
+university-of-mississippi,University of Mississippi,,us,,cs.olemiss.edu,yes,1.1,182,1.5,172,,,,,,
+university-of-missouri,University of Missouri,University of Missouri-Columbia,us,,engineering.missouri.edu,yes,1.2,160,1.7,159,1.1,158,1.3,94,1.2,152
+university-of-montreal,University of Montreal,,ca,,diro.umontreal.ca,yes,2.2,79,14.5,42,1.1,158,1.2,101,2.5,68
+university-of-nebraska,University of Nebraska,,us,,cse.unl.edu,yes,1.6,112,2.0,145,1.3,111,1.1,113,2.0,80
+university-of-nebraska-omaha,University of Nebraska - Omaha,,us,,unomaha.edu,yes,1.2,160,1.5,172,1.1,158,,,1.2,152
+university-of-nevada,University of Nevada,"University of Nevada, Reno",us,,cse.unr.edu,yes,1.3,146,2.0,145,1.0,186,,,1.7,99
+university-of-nevada-las-vegas,University of Nevada Las Vegas,,us,,unlv.edu,yes,1.1,182,1.0,210,1.2,129,,,1.1,173
+university-of-new-brunswick,University of New Brunswick,,ca,,cs.unb.ca,yes,1.1,182,1.1,198,,,,,1.2,152
+university-of-new-hampshire,University of New Hampshire,,us,,cs.unh.edu,yes,1.5,124,3.4,114,1.2,129,,,1.4,125
+university-of-new-mexico,University of New Mexico,,us,,cs.unm.edu,yes,1.3,146,1.3,183,1.3,111,1.2,101,1.5,114
+university-of-new-orleans,University of New Orleans,,us,,uno.edu,yes,1.0,209,1.1,198,,,,,1.1,173
+university-of-north-carolina,University of North Carolina,University of North Carolina at Chapel Hill,us,,cs.unc.edu,yes,4.2,46,23.4,23,2.7,54,2.5,50,3.4,42
+university-of-north-texas,University of North Texas,,us,,cse.unt.edu,yes,1.7,104,4.3,102,1.3,111,,,1.6,108
+university-of-notre-dame,University of Notre Dame,,us,,cse.nd.edu,yes,2.7,63,11.3,59,2.0,71,1.2,101,2.3,72
+university-of-oklahoma,University of Oklahoma,,us,,ou.edu,yes,1.4,133,1.9,149,1.2,129,1.1,113,1.7,99
+university-of-oregon,University of Oregon,,us,,scds.uoregon.edu,yes,1.7,104,6.0,78,1.4,99,1.0,129,1.0,196
+university-of-ottawa,University of Ottawa,,ca,,uottawa.ca,yes,1.6,112,4.6,96,1.2,129,1.8,64,1.2,152
+university-of-pennsylvania,University of Pennsylvania,,us,,cis.upenn.edu,yes,7.0,20,25.1,20,5.7,16,6.4,23,4.2,28
+university-of-pittsburgh,University of Pittsburgh,,us,,cs.pitt.edu,yes,2.4,71,6.2,76,2.4,57,,,1.9,83
+university-of-regina,University of Regina,,ca,,cs.uregina.ca,yes,1.1,182,1.6,164,1.0,186,,,,
+university-of-rhode-island,University of Rhode Island,,us,,web.uri.edu,yes,1.1,182,1.2,188,1.0,186,,,1.2,152
+university-of-rochester,University of Rochester,,us,,cs.rochester.edu,yes,2.7,63,12.2,57,1.8,77,1.6,76,2.2,76
+university-of-saskatchewan,University of Saskatchewan,,ca,,cs.usask.ca,yes,1.1,182,1.0,210,1.1,158,,,1.4,125
+university-of-south-carolina,University of South Carolina,,us,,cse.sc.edu,yes,1.5,124,3.5,112,1.2,129,1.1,113,1.2,152
+university-of-south-florida,University of South Florida,,us,,cse.usf.edu,yes,2.2,79,4.7,93,2.0,71,1.1,113,2.1,77
+university-of-southern-california,University of Southern California,,us,,cs.usc.edu,yes,6.3,23,29.0,17,5.1,20,3.5,34,3.8,35
+university-of-southern-mississippi,University of Southern Mississippi,,us,,usm.edu,yes,1.1,182,1.2,188,,,,,1.2,152
+university-of-tennessee,University of Tennessee,"University of Tennessee, Knoxville",us,,web.eecs.utk.edu,yes,1.7,104,2.4,133,1.6,84,,,1.8,89
+university-of-texas-el-paso,University of Texas - El Paso,,us,,utep.edu,yes,1.2,160,1.8,153,1.2,129,,,1.1,173
+university-of-texas-at-arlington,University of Texas at Arlington,,us,,uta.edu,yes,2.7,63,7.7,68,2.9,49,,,1.8,89
+university-of-texas-at-austin,University of Texas at Austin,,us,,cs.utexas.edu,yes,7.7,15,27.3,18,5.8,15,16.1,7,3.7,36
+university-of-texas-at-dallas,University of Texas at Dallas,,us,,cs.utdallas.edu,yes,3.1,60,14.7,41,2.2,62,1.5,83,2.5,68
+university-of-texas-at-san-antonio,University of Texas at San Antonio,,us,,cs.utsa.edu,yes,1.6,112,2.1,142,1.4,99,,,1.8,89
+university-of-toronto,University of Toronto,,ca,,web.cs.toronto.edu,yes,8.8,13,23.9,21,4.4,27,11.7,11,12.1,4
+university-of-tulsa,University of Tulsa,,us,,engineering.utulsa.edu,yes,1.1,182,1.2,188,1.0,186,,,1.1,173
+university-of-utah,University of Utah,,us,,cs.utah.edu,yes,5.0,32,8.9,65,4.0,32,3.0,38,6.1,13
+university-of-vermont,University of Vermont,,us,,uvm.edu,yes,1.2,160,1.3,183,1.2,129,,,1.2,152
+university-of-victoria,University of Victoria,,ca,,uvic.ca,yes,1.8,95,1.8,153,1.3,111,2.3,53,2.6,64
+university-of-virginia,University of Virginia,,us,,engineering.virginia.edu,yes,5.2,30,19.9,30,4.4,27,4.0,31,2.8,57
+university-of-washington,University of Washington,,us,,cs.washington.edu,yes,10.7,6,30.3,15,6.4,12,14.4,9,11.0,7
+university-of-waterloo,University of Waterloo,,ca,,cs.uwaterloo.ca,yes,7.1,19,22.9,24,5.3,18,8.6,17,4.9,23
+university-of-windsor,University of Windsor,,ca,,uwindsor.ca,yes,1.0,209,,,,,1.3,94,,
+university-of-wisconsin-madison,University of Wisconsin - Madison,University of Wisconsin-Madison,us,,cs.wisc.edu,yes,7.7,15,20.8,28,7.5,8,7.8,18,4.0,31
+university-of-wyoming,University of Wyoming,,us,,uwyo.edu,yes,1.0,209,,,,,,,1.2,152
+utah-state-university,Utah State University,,us,,cs.usu.edu,yes,1.4,133,1.6,164,1.2,129,,,1.7,99
+vanderbilt-university,Vanderbilt University,,us,,engineering.vanderbilt.edu,yes,2.3,75,6.4,75,1.4,99,1.3,94,3.1,52
+virginia-commonwealth-university,Virginia Commonwealth University,,us,,egr.vcu.edu,yes,1.2,160,1.3,183,1.3,111,1.2,101,1.1,173
+virginia-tech,Virginia Tech,,us,,cs.vt.edu,yes,4.5,39,13.2,48,3.6,39,1.3,94,5.1,21
+washington-state-university,Washington State University,,us,,eecs.wsu.edu,yes,1.9,92,3.6,109,1.9,75,1.5,83,1.3,136
+washington-university-in-st-louis,Washington University in St. Louis,,us,,cse.washu.edu,yes,2.8,62,10.4,61,2.1,67,1.8,64,2.3,72
+wayne-state-university,Wayne State University,,us,,cs.wayne.edu,yes,1.8,95,5.1,86,1.6,84,,,1.4,125
+west-virginia-university,West Virginia University,,us,,lcsee.statler.wvu.edu,yes,1.2,160,2.2,136,,,,,,
+western-michigan-university,Western Michigan University,,us,,wmich.edu,yes,1.0,209,,,,,,,1.0,196
+western-university,Western University,,ca,,csd.uwo.ca,yes,1.2,160,2.2,136,1.1,158,,,,
+wichita-state-university,Wichita State University,,us,,wichita.edu,yes,1.2,160,1.6,164,1.1,158,,,1.3,136
+worcester-polytechnic-institute,Worcester Polytechnic Institute,,us,,wpi.edu,yes,2.2,79,4.8,90,1.6,84,,,2.7,61
+yale-university,Yale University,,us,,cpsc.yale.edu,yes,4.2,46,10.1,62,3.0,46,7.2,20,3.2,49
+york-university,York University,,ca,,cse.yorku.ca,yes,1.6,112,5.4,84,1.3,111,1.2,101,1.2,152
