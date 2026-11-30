@@ -26,8 +26,6 @@ else dv.paragraph("⚠️ This file name is not an ID in data/universities.csv."
 ## Faculty quick look
 As of 2026-11-10. **CS only** (as asked; ECE not collected). 79 faculty in CS: 15 good matches, 10 unsure, 54 skipped. Source list: `raw/2026-11-10-university-of-virginia-faculty.md`. Emeritus (10) and courtesy-only (5) appointments left out; School of Data Science faculty (e.g. Thomas Hartvigsen, Chirag Agarwal) not collected.
 
-⚠️ The live directory (https://engineering.virginia.edu/department/computer-science/faculty) is behind a Cloudflare bot check, so the list comes from the Wayback copy of 2025-07-18 plus CSRankings and 2025-26 hiring news (Qizhe Cai, Sarah Elder, Xi Peng). Hires after that may be missing.
-
 Papers/yr are rough OpenAlex counts (all work types); "?" = author record split or unreliable. No 🏠 (shared background) evidence for anyone.
 
 ### Good matches
